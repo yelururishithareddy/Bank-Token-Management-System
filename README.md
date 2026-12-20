@@ -45,9 +45,9 @@ Senior citizens are served first, followed by normal customers.
 
 Queue Properties
 
-* Maximum capacity of each queue: 10
-* Total number of counters: 3
-* Total circular queues: 6
+* Maximum capacity of each queue: 10 customers.
+* Total number of counters: 3.
+* Total circular queues: 6.
 * Token numbers are generated globally and sequentially.
 
 5. Features and Operations
@@ -96,28 +96,32 @@ The system provides six main operations:
 
 The following operations are implemented from scratch:
 
-Enqueue (Insertion):
+Enqueue (Insertion)
 
-* Updates the rear pointer using modulo operation.
+* Updates the rear pointer using the modulo operation.
 * Inserts a new token into the queue.
 * Increments the queue count.
 
 Formula:
+
 rear = (rear + 1) % MAX_SIZE
 
-Dequeue (Deletion):
+Dequeue (Deletion)
 
 * Removes the customer at the front.
 * Moves the front pointer forward.
 * Decrements the queue count.
 
 Formula:
+
 front = (front + 1) % MAX_SIZE
 
-Full Condition:
+Full Condition
+
 count == MAX_SIZE
 
-Empty Condition:
+Empty Condition
+
 count == 0
 
 7. Time Complexity Analysis
@@ -131,28 +135,26 @@ Cancel Token	O(n)
 Display Queue	O(n)
 Duplicate Name Check	O(n)
 
-Note: The basic enqueue and dequeue operations take O(1) time. The complete token-issuing process includes duplicate checking, which takes O(n) time.
-
-Space Complexity
-
-O(MAX_SIZE) per circular queue.
+Space Complexity: O(MAX_SIZE) per circular queue.
 
 The system uses a fixed-size array for each queue and does not require dynamic memory allocation.
+
+Note: The basic enqueue and dequeue operations take O(1) time. The complete token-issuing operation includes duplicate checking, which takes O(n) time.
 
 8. Technologies Used
 
 * Programming Language: C
 * Data Structure: Circular Queue
 * Compiler: GCC
-* Development Environment: Any C-compatible IDE or compiler
+* Application Type: Console-Based Application
 
 9. How to Compile and Run
 
-Step 1: Compile the program
+Step 1: Compile the Program
 
 gcc bank_token.c -o bank_token
 
-Step 2: Run the program
+Step 2: Run the Program
 
 On Linux or macOS:
 
@@ -214,4 +216,4 @@ Project: Bank Token Management System Using Circular Queue
 
 Course: Data Structures and Applications
 
-Language: C
+Programming Language: C
